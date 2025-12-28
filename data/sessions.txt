@@ -1,0 +1,7 @@
+1,2,2024-01-15,60,Cardio Training
+2,3,2024-01-16,45,Yoga Session
+3,4,2024-01-17,90,Weight Lifting
+4,5,2024-01-18,30,HIIT Workout
+5,6,2024-01-19,75,Personal Training
+6,7,2024-02-01,60,Pilates Class
+7,8,2024-02-02,45,Boxing Training

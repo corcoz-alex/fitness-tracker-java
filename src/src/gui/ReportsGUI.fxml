@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.ToggleButton?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <BorderPane layoutX="-4.0" prefHeight="408.0" prefWidth="608.0">
+         <left>
+            <VBox alignment="CENTER" prefHeight="408.0" prefWidth="120.0" spacing="15.0" style="-fx-background-color: #dedede;" BorderPane.alignment="CENTER">
+               <children>
+                  <ToggleButton fx:id="totalCountsButton" mnemonicParsing="false" onAction="#totalCountsButtonHandler" prefHeight="50.0" prefWidth="120.0" text="Total Counts" textAlignment="CENTER" textOverrun="CLIP" wrapText="true" />
+                  <ToggleButton fx:id="sessionCountButton" contentDisplay="CENTER" mnemonicParsing="false" onAction="#sessionCountButtonHandler" prefHeight="50.0" prefWidth="120.0" text="Session Count per Client" textAlignment="CENTER" wrapText="true" />
+                  <ToggleButton fx:id="workoutFrequencyButton" contentDisplay="CENTER" mnemonicParsing="false" onAction="#workoutFrequencyButtonHandler" prefHeight="50.0" prefWidth="120.0" text="Workout Frequency" textAlignment="CENTER" wrapText="true" />
+                  <ToggleButton fx:id="mostActiveButton" contentDisplay="CENTER" mnemonicParsing="false" onAction="#mostActiveButtonHandler" prefHeight="50.0" prefWidth="120.0" text="Most Active Client" wrapText="true" />
+                  <ToggleButton fx:id="noSessionsButton" contentDisplay="CENTER" mnemonicParsing="false" onAction="#noSessionsButtonHandler" prefHeight="50.0" prefWidth="120.0" text="Clients With no Sessions" textAlignment="CENTER" wrapText="true" />
+               </children>
+               <BorderPane.margin>
+                  <Insets />
+               </BorderPane.margin>
+            </VBox>
+         </left>
+         <center>
+            <TextArea fx:id="reportTextArea" editable="false" prefHeight="210.0" prefWidth="293.0" wrapText="true" BorderPane.alignment="CENTER">
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+               <BorderPane.margin>
+                  <Insets bottom="100.0" left="20.0" right="20.0" top="100.0" />
+               </BorderPane.margin>
+            </TextArea>
+         </center>
+         <right>
+            <GridPane alignment="CENTER_LEFT" prefHeight="408.0" prefWidth="86.0" BorderPane.alignment="CENTER">
+              <columnConstraints>
+                <ColumnConstraints hgrow="SOMETIMES" maxWidth="33.199951171875" minWidth="0.0" prefWidth="0.0" />
+                <ColumnConstraints hgrow="SOMETIMES" maxWidth="86.4" minWidth="10.0" prefWidth="86.4" />
+              </columnConstraints>
+              <rowConstraints>
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="69.19998779296876" minHeight="10.0" prefHeight="69.19998779296876" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="67.60001220703126" minHeight="10.0" prefHeight="67.60001220703126" vgrow="SOMETIMES" />
+                <RowConstraints maxHeight="73.79996337890623" minHeight="10.0" prefHeight="71.19998779296878" vgrow="SOMETIMES" />
+                <RowConstraints maxHeight="68.80003662109374" minHeight="10.0" prefHeight="66.40001220703124" vgrow="SOMETIMES" />
+              </rowConstraints>
+               <children>
+                  <MenuButton fx:id="switchReportButton" alignment="CENTER" mnemonicParsing="false" text="Switch" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="5" GridPane.valignment="CENTER">
+                    <items>
+                      <MenuItem fx:id="switchToClientsButton" mnemonicParsing="false" onAction="#switchToClientsButtonHandler" text="Clients" />
+                      <MenuItem fx:id="switchToSessionsButton" mnemonicParsing="false" onAction="#switchToSessionsButtonHandler" text="Sessions" />
+                    </items>
+                  </MenuButton>
+               </children>
+            </GridPane>
+         </right>
+      </BorderPane>
+   </children>
+</AnchorPane>
